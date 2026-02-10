@@ -2,7 +2,7 @@ function fetchWeather() {
     let searchInput = document.getElementById("search").value;
     let weatherDataSection = document.getElementById("weather-data");
     weatherDataSection.style.display = "block";
-    let apiKey = "a7ab831412621a7f6d6f72b165a8ac6d";
+    let apiKey = "";
     if (searchInput == "") {
         weatherDataSection.innerHTML = `
         <div>
